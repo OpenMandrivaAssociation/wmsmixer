@@ -1,14 +1,14 @@
 Summary:  	Dockapp sound mixer adjustable with mouse wheel
 Name:		wmsmixer
 Version:	0.5.1
-Release:	11
+Release:	12
 License:	GPL
 Group:		Graphical desktop/WindowMaker
 Source0:	%{name}-%{version}.tar.bz2
 Source1:	%{name}-icons.tar.bz2
 Patch0:		%name.patch
 Patch1:		%name-Imakefile.patch
-URL:		https://www.hibernaculum.net/wmsmixer.html
+URL:		https://www.dockapps.net/wmsmixer
 BuildRequires:	pkgconfig(x11)
 BuildRequires:	pkgconfig(xpm)
 BuildRequires:	pkgconfig(xext)
